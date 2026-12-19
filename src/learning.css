@@ -1,0 +1,47 @@
+.learning-shortcuts{margin-top:14px;flex-wrap:wrap}
+.recall-prompt .field{margin-top:10px}
+.recall-comparison{margin-top:12px}
+.explanation-heading{display:flex;align-items:center;justify-content:space-between;gap:8px;margin:12px 0 8px}
+.solution .explanation-heading h3{margin:0}
+.explanation-heading button{min-height:36px;padding:0 9px;font-size:12px;flex:none}
+.explanation-heading [aria-pressed=true],.problem-ratings [aria-pressed=true]{color:var(--accent);background:var(--tint);border-color:var(--accent)}
+.cloze-instruction{color:var(--muted);font-size:13px;margin:4px 0 6px}
+.cloze-gap{display:inline-flex;vertical-align:baseline;padding:0 9px;min-height:32px;min-width:38px;color:var(--accent);border:1px dashed var(--accent);background:var(--tint);margin:2px}
+.feynman{border-top:1px solid var(--edge);padding-top:10px;margin-top:14px;font-size:14px}
+.feynman label,.scratchpad{margin-top:8px}
+.scratchpad{margin-top:16px;font-size:14px;font-weight:620}
+.scratchpad textarea,.feynman textarea{font-weight:400}
+.quick-answer{padding:12px 15px;border-radius:12px;background:var(--tint);margin-top:12px}
+.quick-answer h3{font-size:16px;margin-bottom:4px}
+.problem-ratings{margin-top:12px;font-size:14px}
+.problem-ratings .row{margin-top:7px;flex-wrap:wrap}
+.problem-ratings button{font-size:13px}
+.solution-actions .primary:only-child{margin-left:auto}
+.flash-area{max-width:640px;margin:0 auto}
+.flash-card{display:flex;align-items:flex-start;justify-content:center;flex-direction:column;width:100%;min-height:260px;text-align:left;padding:24px;gap:14px;background:var(--paper);font-size:15px;font-weight:480}
+.flash-label,.flash-flip-hint{color:var(--accent);font-size:13px;font-weight:650}
+.flash-main{font-size:clamp(16px,2.2vw,22px);font-weight:620}
+.flash-options{display:grid;gap:6px;font-size:14px}
+.flash-flip-hint{display:flex;align-items:center;gap:7px;margin-top:9px}
+.flash-ratings,.flash-nav{margin-top:12px;display:flex;justify-content:space-between;gap:8px}
+.flash-ratings button{flex:1}
+.flash-nav span{font-size:13px;color:var(--muted)}
+.calculator-launch{position:fixed;z-index:2;right:18px;bottom:18px;background:var(--paper);box-shadow:var(--shadow)}
+body:has(.calculator-launch) main{padding-bottom:80px}
+.calculator-dialog{position:fixed;inset:auto 14px 14px auto;margin:0;width:min(330px,calc(100vw - 28px))}
+.calculator-dialog::backdrop{background:#0b1d2435;backdrop-filter:none}
+.calculator-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:5px}
+.calculator-grid button{padding:0}
+.calculator-equals{grid-column:span 2}
+#calculator-form output{min-height:30px;padding:0 5px;color:var(--accent);font-weight:650}
+@media(max-width:960px){
+  .calculator-launch{bottom:calc(77px + env(safe-area-inset-bottom));right:12px}
+  body:has(.calculator-launch) main{padding-bottom:calc(145px + env(safe-area-inset-bottom))}
+  .calculator-dialog{bottom:calc(70px + env(safe-area-inset-bottom));max-height:calc(100dvh - 80px - env(safe-area-inset-bottom))}
+}
+@media(max-width:620px){
+  .flash-card{padding:18px;min-height:220px}
+  .flash-nav button,.learning-shortcuts button{font-size:12px;padding:0 8px;gap:5px}
+  .learning-shortcuts .icon{width:16px}
+  .calculator-launch{width:44px;padding:0;font-size:0;gap:0}
+}

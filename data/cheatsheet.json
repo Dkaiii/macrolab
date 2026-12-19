@@ -1,0 +1,388 @@
+{
+  "1": [
+    [
+      "Khan hiếm",
+      "Nguồn lực hữu hạn trong khi nhu cầu lớn hơn khả năng đáp ứng."
+    ],
+    [
+      "Chi phí cơ hội",
+      "Giá trị của phương án tốt nhất phải từ bỏ khi chọn một phương án."
+    ],
+    [
+      "Phân tích cận biên",
+      "So lợi ích tăng thêm với chi phí tăng thêm trước khi quyết định."
+    ],
+    [
+      "Đường giới hạn khả năng sản xuất",
+      "Mô tả các phối hợp sản lượng tối đa khi nguồn lực và công nghệ đã cho."
+    ],
+    [
+      "Điểm nằm trong đường giới hạn",
+      "Có thể sản xuất nhiều hơn ít nhất một hàng hóa với nguồn lực hiện có."
+    ],
+    [
+      "Điểm ngoài đường giới hạn",
+      "Chưa đạt được với nguồn lực và công nghệ hiện tại."
+    ],
+    [
+      "Lợi thế tuyệt đối",
+      "Tạo cùng lượng sản phẩm với ít nguồn lực hơn."
+    ],
+    [
+      "Lợi thế so sánh",
+      "Có chi phí cơ hội thấp hơn khi sản xuất một hàng hóa."
+    ],
+    [
+      "Vĩ mô",
+      "Nghiên cứu sản lượng, việc làm, lạm phát và hoạt động của cả nền kinh tế."
+    ],
+    [
+      "Thực chứng và chuẩn tắc",
+      "Phát biểu thực chứng có thể kiểm chứng. Phát biểu chuẩn tắc nêu điều nên làm."
+    ]
+  ],
+  "2": [
+    [
+      "GDP",
+      "Giá trị hàng hóa và dịch vụ cuối cùng sản xuất trong lãnh thổ, trong một kỳ."
+    ],
+    [
+      "Phương pháp chi tiêu",
+      "GDP = C + I + G + (X − M). Khoản chuyển giao không thuộc G."
+    ],
+    [
+      "Giá trị gia tăng",
+      "Giá trị đầu ra trừ chi phí đầu vào trung gian. Cộng giá trị gia tăng để tránh tính trùng."
+    ],
+    [
+      "GDP danh nghĩa",
+      "Định giá sản lượng theo giá của chính kỳ đang tính."
+    ],
+    [
+      "GDP thực",
+      "Trong bài tập giá cố định, định giá sản lượng hiện tại theo giá năm gốc."
+    ],
+    [
+      "Chỉ số điều chỉnh GDP",
+      "Deflator = (GDP danh nghĩa / GDP thực) × 100."
+    ],
+    [
+      "CPI",
+      "CPI = (chi phí giỏ hàng tại giá hiện tại / chi phí giỏ hàng tại giá gốc) × 100."
+    ],
+    [
+      "Tỷ lệ lạm phát",
+      "π = [(chỉ số giá kỳ này − chỉ số giá kỳ trước) / chỉ số giá kỳ trước] × 100%."
+    ],
+    [
+      "Lực lượng lao động",
+      "Số người có việc làm cộng số người thất nghiệp đang tìm việc."
+    ],
+    [
+      "Tỷ lệ thất nghiệp",
+      "Số người thất nghiệp chia cho lực lượng lao động rồi nhân 100%."
+    ],
+    [
+      "GDP và GNI",
+      "GNI bằng GDP cộng thu nhập sơ cấp ròng từ nước ngoài."
+    ]
+  ],
+  "3": [
+    [
+      "Thu nhập khả dụng",
+      "Trong mô hình đơn giản với thuế ròng T, Yd = Y − T."
+    ],
+    [
+      "Hàm tiêu dùng",
+      "C = C₀ + c·Yd, với c là khuynh hướng tiêu dùng cận biên."
+    ],
+    [
+      "Khuynh hướng tiết kiệm cận biên",
+      "Trong mô hình hộ gia đình đơn giản, MPS = 1 − MPC."
+    ],
+    [
+      "Cân bằng hàng hóa",
+      "Trong mô hình chi tiêu Keynes, sản lượng Y bằng tổng chi tiêu dự kiến."
+    ],
+    [
+      "Số nhân chi tiêu chính phủ",
+      "1/(1 − c) trong nền kinh tế đóng, giá cố định và thuế tự định."
+    ],
+    [
+      "Số nhân thuế tự định",
+      "−c/(1 − c) với giả định của mô hình Keynes giản đơn."
+    ],
+    [
+      "Số nhân có thuế tỷ lệ và nhập khẩu",
+      "Nếu T = T₀ + tY, M = M₀ + mY, số nhân chi tiêu là 1/[1 − c(1 − t) + m]."
+    ],
+    [
+      "Số nhân ngân sách cân bằng",
+      "Nếu G và thuế tự định tăng cùng lượng, sản lượng tăng cùng lượng đó trong mô hình đóng đơn giản."
+    ],
+    [
+      "Ổn định tự động",
+      "Thuế và trợ cấp có thể giảm biên độ dao động của thu nhập khả dụng."
+    ],
+    [
+      "Thâm hụt ngân sách",
+      "Trong mô hình đơn giản, thâm hụt = G − T với T là thuế ròng."
+    ]
+  ],
+  "4": [
+    [
+      "Chức năng của tiền",
+      "Phương tiện trao đổi, đơn vị tính và phương tiện cất giữ giá trị."
+    ],
+    [
+      "Tiền cơ sở",
+      "H = C + R, với C là tiền mặt ngoài ngân hàng và R là dự trữ ngân hàng."
+    ],
+    [
+      "Cung tiền hẹp trong mô hình",
+      "M = C + D, với D là tiền gửi có thể dùng để thanh toán."
+    ],
+    [
+      "Tỷ lệ dự trữ",
+      "r = R/D. Phân biệt dự trữ thực tế và mức dự trữ bắt buộc."
+    ],
+    [
+      "Số nhân tiền giản đơn",
+      "1/r nếu công chúng không giữ tiền mặt và ngân hàng không giữ dự trữ vượt mức."
+    ],
+    [
+      "Số nhân tiền có tiền mặt",
+      "M/H = (1 + c)/(c + r), với c = C/D và r = R/D."
+    ],
+    [
+      "Cầu tiền thực",
+      "Mᵈ/P = L(Y,i), thường tăng theo thu nhập và giảm khi lãi suất danh nghĩa tăng."
+    ],
+    [
+      "Nghiệp vụ thị trường mở",
+      "Mua chứng khoán làm tăng dự trữ ngân hàng, nếu các yếu tố khác giữ nguyên."
+    ],
+    [
+      "Phương trình trao đổi",
+      "MV = PY. Diễn giải nhân quả cần giả định về V, Y và cung tiền."
+    ],
+    [
+      "Lãi suất thực",
+      "Quan hệ Fisher gần đúng r ≈ i − πᵉ."
+    ]
+  ],
+  "5": [
+    [
+      "Đường IS",
+      "Các cặp (Y,i) làm thị trường hàng hóa cân bằng."
+    ],
+    [
+      "Đường LM",
+      "Các cặp (Y,i) làm cung và cầu số dư tiền thực bằng nhau trong mô hình chuẩn."
+    ],
+    [
+      "IS dốc xuống",
+      "Lãi suất thấp thường khuyến khích đầu tư, làm tăng cầu và sản lượng cân bằng."
+    ],
+    [
+      "LM dốc lên",
+      "Thu nhập cao làm tăng cầu tiền. Với cung tiền thực cố định, lãi suất cân bằng tăng."
+    ],
+    [
+      "Giao điểm IS–LM",
+      "Xác định Y và i trong ngắn hạn khi mức giá đã cho."
+    ],
+    [
+      "Tài khóa mở rộng",
+      "G tăng hoặc thuế giảm làm IS dịch phải, các yếu tố khác giữ nguyên."
+    ],
+    [
+      "Tiền tệ mở rộng",
+      "M/P tăng làm LM dịch xuống hoặc sang phải trong mô hình cung tiền cố định."
+    ],
+    [
+      "Lấn át đầu tư",
+      "Tài khóa mở rộng có thể đẩy lãi suất lên và làm giảm một phần đầu tư tư nhân."
+    ],
+    [
+      "Bẫy thanh khoản",
+      "Khi cầu tiền rất nhạy với lãi suất ở mức thấp, mở rộng cung tiền có thể tác động yếu đến sản lượng."
+    ],
+    [
+      "Từ IS–LM đến AD",
+      "Mức giá cao hơn làm M/P giảm. Với các giả định chuẩn, Y cân bằng giảm."
+    ]
+  ],
+  "6": [
+    [
+      "Xuất khẩu ròng",
+      "NX = X − M."
+    ],
+    [
+      "Tiết kiệm và đầu tư",
+      "Trong mô hình đơn giản bỏ qua thu nhập và chuyển giao quốc tế, NX = S − I."
+    ],
+    [
+      "Tỷ giá danh nghĩa",
+      "Cần ghi rõ quy ước. Nếu E là nội tệ trên một đơn vị ngoại tệ, E tăng nghĩa là nội tệ mất giá."
+    ],
+    [
+      "Tỷ giá thực",
+      "Với quy ước trên, ε = E·P*/P. ε tăng là mất giá thực của nội tệ."
+    ],
+    [
+      "Ngang giá sức mua",
+      "Trong dạng tuyệt đối và cùng giỏ hàng, E ≈ P/P*."
+    ],
+    [
+      "Tài khoản vãng lai",
+      "Gồm hàng hóa, dịch vụ, thu nhập sơ cấp và thu nhập thứ cấp ròng."
+    ],
+    [
+      "Mundell–Fleming",
+      "Mở rộng IS–LM sang nền kinh tế mở nhỏ trong ngắn hạn."
+    ],
+    [
+      "Vốn di chuyển hoàn hảo",
+      "Trong mô hình đơn giản không có rủi ro hay kỳ vọng đổi tỷ giá, i = i*."
+    ],
+    [
+      "Tỷ giá thả nổi",
+      "Với vốn di chuyển hoàn hảo và giá cố định, tiền tệ thường mạnh hơn tài khóa trong việc thay đổi sản lượng."
+    ],
+    [
+      "Tỷ giá cố định",
+      "Với vốn di chuyển hoàn hảo, tài khóa có tác động lên sản lượng. Can thiệp giữ tỷ giá hạn chế chính sách tiền tệ độc lập."
+    ]
+  ],
+  "7": [
+    [
+      "Tổng cầu AD",
+      "Mối quan hệ giữa mức giá và sản lượng được cầu trong nền kinh tế."
+    ],
+    [
+      "Dịch chuyển AD",
+      "Tăng chi tiêu dự kiến tại cùng mức giá làm AD dịch sang phải."
+    ],
+    [
+      "Tổng cung ngắn hạn SRAS",
+      "Thường dốc lên khi tiền lương, kỳ vọng giá hoặc chi phí điều chỉnh chậm."
+    ],
+    [
+      "Tổng cung dài hạn LRAS",
+      "Thẳng đứng tại sản lượng tiềm năng trong mô hình chuẩn."
+    ],
+    [
+      "Sản lượng tiềm năng",
+      "Mức sản lượng tương ứng với việc sử dụng nguồn lực ở mức bình thường."
+    ],
+    [
+      "Khoảng cách sản lượng",
+      "Có thể đo bằng (Y − Y*)/Y*. Dấu âm thường ứng với nguồn lực chưa được sử dụng hết."
+    ],
+    [
+      "Cú sốc cầu dương",
+      "Trong ngắn hạn, AD dịch phải làm sản lượng và mức giá tăng."
+    ],
+    [
+      "Cú sốc cung bất lợi",
+      "SRAS dịch trái làm mức giá tăng và sản lượng giảm trong ngắn hạn."
+    ],
+    [
+      "Đình lạm",
+      "Lạm phát cao đi cùng hoạt động kinh tế yếu hoặc thất nghiệp cao."
+    ],
+    [
+      "Điều chỉnh dài hạn",
+      "Sau một cú sốc cầu đơn thuần, kỳ vọng và tiền lương điều chỉnh, đưa sản lượng về tiềm năng trong mô hình chuẩn."
+    ]
+  ],
+  "8": [
+    [
+      "Phillips ngắn hạn",
+      "π = πᵉ − β(u − uₙ) + v, với β > 0 và v là cú sốc cung."
+    ],
+    [
+      "Lạm phát kỳ vọng",
+      "Kỳ vọng lạm phát cao hơn dịch đường Phillips ngắn hạn lên."
+    ],
+    [
+      "Thất nghiệp tự nhiên",
+      "Gồm thất nghiệp do tìm việc và do cơ cấu. Có thể thay đổi theo thị trường lao động."
+    ],
+    [
+      "Phillips dài hạn",
+      "Thẳng đứng ở uₙ khi kỳ vọng điều chỉnh và cú sốc cung không kéo dài."
+    ],
+    [
+      "Lạm phát do cầu kéo",
+      "Cầu tăng có thể đẩy sản lượng lên trên tiềm năng và làm lạm phát tăng."
+    ],
+    [
+      "Lạm phát do chi phí đẩy",
+      "Cú sốc chi phí bất lợi có thể làm lạm phát và thất nghiệp cùng tăng."
+    ],
+    [
+      "Giảm lạm phát",
+      "Lạm phát vẫn có thể dương, nhưng tốc độ tăng mức giá chậm lại."
+    ],
+    [
+      "Giảm phát",
+      "Mức giá chung giảm, tức tỷ lệ lạm phát âm."
+    ],
+    [
+      "Tỷ lệ hy sinh",
+      "Sản lượng bị mất tích lũy để giảm lạm phát một điểm phần trăm, theo quy ước đo của bài."
+    ],
+    [
+      "Định luật Okun",
+      "Quan hệ thực nghiệm giữa biến động thất nghiệp và sản lượng. Hệ số phụ thuộc nền kinh tế và thời kỳ."
+    ]
+  ],
+  "9": [
+    [
+      "Năng suất lao động",
+      "Sản lượng trên một lao động hoặc một giờ lao động."
+    ],
+    [
+      "Tăng trưởng bình quân đầu người",
+      "Gần đúng bằng tăng trưởng GDP thực trừ tốc độ tăng dân số."
+    ],
+    [
+      "Cobb–Douglas",
+      "Y = A·K^α·L^(1−α), 0 < α < 1. Quy mô tăng cùng tỷ lệ cho đầu ra tăng cùng tỷ lệ nếu A cố định."
+    ],
+    [
+      "Hàm sản xuất bình quân",
+      "Trong mô hình không có tiến bộ công nghệ, k = K/L và y = Y/L = f(k)."
+    ],
+    [
+      "Tích lũy vốn Solow",
+      "Δk = s·f(k) − (δ + n)k trong dạng liên tục không có tiến bộ công nghệ."
+    ],
+    [
+      "Trạng thái dừng",
+      "Vốn bình quân không đổi khi s·f(k*) = (δ + n)k*."
+    ],
+    [
+      "Lao động hiệu quả",
+      "Nếu công nghệ tăng với tốc độ g, trên mỗi đơn vị lao động hiệu quả điều kiện dừng là s·f(k*) = (δ + n + g)k* trong dạng liên tục."
+    ],
+    [
+      "Tiêu dùng trạng thái dừng",
+      "Trong mô hình không có g, c* = f(k*) − (δ + n)k*."
+    ],
+    [
+      "Quy tắc vàng",
+      "Tiêu dùng trạng thái dừng đạt cực đại tại f′(k*) = δ + n + g trong mô hình Solow chuẩn."
+    ],
+    [
+      "Tiết kiệm và tăng trưởng",
+      "Tiết kiệm cao hơn nâng mức sản lượng trạng thái dừng. Tăng trưởng bình quân dài hạn trong Solow do tiến bộ công nghệ ngoại sinh."
+    ],
+    [
+      "Hội tụ có điều kiện",
+      "Các nền kinh tế có tham số và công nghệ tương tự có xu hướng tiến tới các mức trạng thái dừng tương tự."
+    ]
+  ]
+}

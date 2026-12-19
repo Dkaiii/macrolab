@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>MacroLab – Ôn Kinh tế vĩ mô</title>
+  <link rel="icon" href="./assets/logo.svg">
+  <link rel="stylesheet" href="./src/style.css">
+  <link rel="stylesheet" href="./src/practice.css">
+  <link rel="stylesheet" href="./src/review.css">
+  <link rel="stylesheet" href="./src/learning.css">
+  <link rel="stylesheet" href="./src/tools.css">
+  <link rel="manifest" href="./manifest.webmanifest">
+  <meta name="theme-color" content="#11695f">
+  <link rel="apple-touch-icon" href="./assets/icon-192.png">
+  <link rel="stylesheet" href="./assets/katex/katex.min.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Đến nội dung chính</a>
+  <p id="app-announcement" class="study-announcement" role="status"></p>
+  <div id="app"><main class="notice"><h1>MacroLab</h1>
+    <p id="loading" role="status">Đang mở bộ câu hỏi…</p>
+  </main></div>
+  <dialog id="modal" aria-labelledby="dialog-title"></dialog>
+  <script>
+    if (location.protocol === 'file:') {
+      document.getElementById('loading').innerHTML = 'Mở Terminal trong thư mục dự án, chạy <code>node serve.mjs</code> hoặc <code>npx serve</code> rồi mở địa chỉ hiện ra.'
+    } else {
+      const script = document.createElement('script')
+      script.type = 'module'
+      script.src = './src/app.js'
+      document.body.append(script)
+      if ('serviceWorker' in navigator) navigator.serviceWorker.register('./sw.js').catch(() => {})
+    }
+  </script>
+</body>
+</html>
